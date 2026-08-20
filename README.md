@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxzerodha.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/zerodha-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/zerodha-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/zerodha-clone/#included)
 
 **MXZerodha** is a production-ready, white-label Zerodha clone: a complete trading & betting platform with live markets, order book, KYC/AML, and admin controls — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom trading/betting platforms run $200k–$1.5M and 8–18 months. A proven w
 ## 📚 Resources
 
 - � [Zerodha Clone — Full Solution Page](https://miracuves.com/zerodha-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Trading/Betting Platform Cost in 2026?](https://miracuves.com/zerodha-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Zerodha Clone Script in 2026](https://miracuves.com/zerodha-clone/blog/) features, pricing & launch guide
-- � [Pricing/Matching Engine Architecture](https://miracuves.com/zerodha-clone/blog/) latency, fairness, risk controls
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/zerodha-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Trading/Betting Platform Cost in 2026?](https://miracuves.com/zerodha-clone#features) pricing breakdown & what's included
+- 📝 [Best Zerodha Clone Script in 2026](https://miracuves.com/zerodha-clone#features) features, pricing & launch guide
+- � [Pricing/Matching Engine Architecture](https://miracuves.com/zerodha-clone#features) latency, fairness, risk controls
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/zerodha-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
